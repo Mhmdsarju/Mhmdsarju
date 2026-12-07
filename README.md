@@ -69,7 +69,7 @@ software systems.
 
 **Availability:** Remote · On-site · Open to Relocation
 
-**Portfolio:** [mhmdsarju.github.io/portfolio](https://mhmdsarju.github.io/portfolio/)
+**Portfolio:** [mhmdsarju.online](https://mhmdsarju.online)
 
 **Resume:** [View Resume](https://drive.google.com/file/d/1GeW1WOZ7LiO6jZTOzVNP8eel9luNWr1w/view?usp=sharing)
 
